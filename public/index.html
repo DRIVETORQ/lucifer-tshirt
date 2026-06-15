@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuciFerX14 T-Shirt</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">Luci<span>FerX</span>14</div>
+    <a href="#order">Order Now</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="tag">Limited Drop</p>
+        <h1>LuciFerX14 Gothic Warrior T-Shirt</h1>
+        <p class="sub">Pay securely and place order directly from the website. No WhatsApp needed.</p>
+        <div class="price">₹699</div>
+        <a class="btn" href="#order">Buy Now</a>
+      </div>
+      <div class="preview">
+        <img src="tshirt-preview.png" alt="LuciFerX14 T-Shirt">
+      </div>
+    </section>
+
+    <section class="order" id="order">
+      <div class="box">
+        <h2>Checkout</h2>
+        <p class="muted">Your order will be placed only after successful payment.</p>
+
+        <form id="checkoutForm">
+          <input id="name" type="text" placeholder="Full Name" required>
+          <input id="phone" type="tel" placeholder="Phone Number" required>
+
+          <select id="size" required>
+            <option value="">Select Size</option>
+            <option>S</option>
+            <option>M</option>
+            <option>L</option>
+            <option>XL</option>
+            <option>XXL</option>
+          </select>
+
+          <select id="quantity" required>
+            <option value="1">Quantity: 1</option>
+            <option value="2">Quantity: 2</option>
+            <option value="3">Quantity: 3</option>
+            <option value="4">Quantity: 4</option>
+            <option value="5">Quantity: 5</option>
+          </select>
+
+          <textarea id="address" placeholder="Full Delivery Address" required></textarea>
+
+          <div class="total">
+            <span>Total</span>
+            <strong id="total">₹699</strong>
+          </div>
+
+          <button type="submit" id="payBtn">Pay & Place Order</button>
+        </form>
+
+        <div id="message"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 LuciFerX14. All rights reserved.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
